@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-service-maintenance
-description: Maintain SigmaOS-data-service (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-data-service (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-data-service Maintenance & Parity Skill
