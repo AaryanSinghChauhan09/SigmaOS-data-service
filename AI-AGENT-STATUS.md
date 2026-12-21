@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-data-service
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem
 - **Implementation:** Rust crate — 3 source file(s), ~422 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
+- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
