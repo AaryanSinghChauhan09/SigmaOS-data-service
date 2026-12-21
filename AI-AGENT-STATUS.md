@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-data-service
 - **Description:** > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem
-- **Implementation:** Rust crate — 3 source file(s), ~422 LOC
+- **Implementation:** Rust — 4 source file(s), ~432 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
