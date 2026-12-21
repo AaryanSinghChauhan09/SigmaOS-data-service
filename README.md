@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-system-service`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-system-service. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
