@@ -3,7 +3,7 @@ name = "SigmaOS-data-service"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "> Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem"
+description = "Data-service supervisor CLI — lifecycle state machine (idle→running→stopped)"
 upstream = []
 
 [contract]

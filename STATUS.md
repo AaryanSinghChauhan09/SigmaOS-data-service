@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem.
+- **Description:** Data-service supervisor CLI — lifecycle state machine (idle→running→stopped)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-service` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

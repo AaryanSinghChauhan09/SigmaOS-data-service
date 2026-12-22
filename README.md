@@ -1,6 +1,6 @@
 # SigmaOS-data-service
 
-- **Description:** > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Data-service supervisor CLI — lifecycle state machine (idle→running→stopped)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~422 non-empty LOC
 - **Tests:** `tests/` present

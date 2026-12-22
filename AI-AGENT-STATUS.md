@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-data-service
-- **Description:** > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Data-service supervisor CLI — lifecycle state machine (idle→running→stopped)
 - **Implementation:** Rust — 4 source file(s), ~432 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
