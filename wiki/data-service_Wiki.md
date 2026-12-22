@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-service`
 - **Maturity:** Implemented
 - **Language:** rust
 
